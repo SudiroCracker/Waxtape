@@ -65,6 +65,19 @@
   "spotted": [],
   "products": [
     {
+      "id": "be-not-afraid",
+      "name": "Be Not Afraid",
+      "collab": null,
+      "group": "apparel",
+      "category": "tops",
+      "type": "tshirt",
+      "tags": ["black", "polyphia", "graphic-tee", "gothic", "boxy"],
+      "description": "Black boxy tee with a Polyphia tribute print: a weeping angel before a gothic cathedral, framed in pink wrought-iron scrollwork. Be not afraid.",
+      "uploaded": "2026-12-08",
+      "updated": "2026-12-08",
+      "version": "1.0.0"
+    },
+    {
       "id": "bethel",
       "name": "Bethel",
       "collab": null,
